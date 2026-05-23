@@ -35,7 +35,7 @@ public class Demo1 {
 	
 		A a = new B();
 		a.m1();   //M1 method from class A
-				//M1 method from class B
+		        	//M1 method from class B
 		
 		
 		

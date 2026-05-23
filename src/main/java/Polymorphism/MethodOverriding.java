@@ -24,7 +24,7 @@ public class MethodOverriding {
 	public static void main(String[] args) {
 		
 		A a1= new A();
-		a1.car(" Mahendra", 25000);
+		a1.car(" Mahindra", 25000);
 		A a = new B();
 		a.car(" Kia", 20000);
 		
